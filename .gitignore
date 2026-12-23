@@ -1,0 +1,6 @@
+.env
+technical_documentation.md
+__pycache__
+.venv
+app.egg-info
+.DS_Store
